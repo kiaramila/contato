@@ -14,7 +14,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="google-site-verification" content="CmMuI3lpFYZATTMu7IfEE6sgNa3P-n_ZR2YdtvsPBag" />
-    <title>Kiara Mila – Jornalista de Automobilismo e Motorsport Content Creator | F1 | #PapoDeGrid</title>
+    <title>Kiara Mila | Motorsport Content Creator</title>
 
     <!-- Favicon -->
     <link rel="icon" type="image/x-icon" href="/contato/favicon.ico">
@@ -39,14 +39,14 @@
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Kiara Mila">
     <meta property="og:url" content="https://kiaramila.github.io/contato/">
-    <meta property="og:title" content="Kiara Mila | Jornalista de Automobilismo">
+    <meta property="og:title" content="Kiara Mila | Motorsport Content Creator">
     <meta property="og:description" content="Jornalista, bastidores da Fórmula 1, artigos e contato comercial.">
     <meta property="og:image" content="https://kiaramila.github.io/contato/foto.jpg">
 
     <!-- Twitter / X Cards -->
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:url" content="https://kiaramila.github.io/contato/">
-    <meta name="twitter:title" content="Kiara Mila | Jornalista de Automobilismo">
+    <meta name="twitter:title" content="Kiara Mila | Motorsport Content Creator">
     <meta name="twitter:description" content="Cartão oficial, bastidores da Fórmula 1, artigos e contato comercial.">
     <meta name="twitter:image" content="https://kiaramila.github.io/contato/foto.jpg">
     
@@ -287,194 +287,4 @@
             </p>
             <div class="space-y-3">
                 <a id="mailto-link" href="mailto:kiaramila@gmail.com?subject=Contato%20Comercial%20/%20Imprensa%20-%20Kiara%20Mila" class="flex items-center justify-center space-x-2 w-full py-3 px-4 bg-red-600 hover:bg-red-700 text-white font-semibold rounded-xl text-sm transition-colors shadow-lg shadow-red-600/25">
-                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
-                    <span>kiaramila@gmail.com</span>
-                </a>
-            </div>
-        </div>
-    </div>
-
-    <!-- Scripts de Controle: Modal, Autoplay, Idioma e Compartilhamento -->
-    <script>
-        const modal = document.getElementById('contact-modal');
-        const modalContent = document.getElementById('modal-content');
-        const bgVideo = document.getElementById('bg-video');
-        const langMenu = document.getElementById('lang-menu');
-        const langBtn = document.getElementById('lang-btn');
-        const langWrapper = document.getElementById('lang-wrapper');
-        const currentLangLabel = document.getElementById('current-lang-label');
-        const mailtoLink = document.getElementById('mailto-link');
-        const shareToast = document.getElementById('share-toast');
-
-        const translations = {
-            pt: {
-                htmlLang: 'pt-BR',
-                label: 'PT',
-                subtitle: 'Jornalista & Motorsport Content Creator',
-                ig_sub: '@kiaramila • Bastidores do Paddock',
-                tt_sub: '@kiaramila_ • Vídeos rápidos e bastidores',
-                col_title: 'Coluna #PapoDeGrid',
-                col_sub: 'Artigos e análises de pista',
-                contact_title: 'Contato',
-                contact_sub: 'Assessoria, pautas e parcerias',
-                modal_title: 'Contato Comercial',
-                modal_desc: 'Para propostas de patrocínio, pautas jornalísticas, cobertura de eventos e assessoria de imprensa:',
-                mail_subject: 'Contato Comercial / Imprensa - Kiara Mila',
-                share_title: 'Kiara Mila | Jornalista de Automobilismo',
-                share_text: 'Jornalista, bastidores da Fórmula 1, artigos e contato comercial.',
-                copied: 'Link copiado!'
-            },
-            en: {
-                htmlLang: 'en',
-                label: 'EN',
-                subtitle: 'Journalist & Motorsport Content Creator',
-                ig_sub: '@kiaramila • Paddock Behind the Scenes',
-                tt_sub: '@kiaramila_ • Quick videos & paddock moments',
-                col_title: '#PapoDeGrid Column',
-                col_sub: 'Articles & trackside analysis',
-                contact_title: 'Contact',
-                contact_sub: 'Press, stories & partnerships',
-                modal_title: 'Business Contact',
-                modal_desc: 'For sponsorship proposals, editorial inquiries, event coverage, and press relations:',
-                mail_subject: 'Business / Press Inquiry - Kiara Mila',
-                share_title: 'Kiara Mila | Motorsport Journalist',
-                share_text: 'Motorsport journalist, Formula 1 paddock behind the scenes, articles, and business inquiries.',
-                copied: 'Link copied!'
-            },
-            es: {
-                htmlLang: 'es',
-                label: 'ES',
-                subtitle: 'Periodista & Motorsport Content Creator',
-                ig_sub: '@kiaramila • Detrás de cámaras del Paddock',
-                tt_sub: '@kiaramila_ • Videos rápidos y bastidores',
-                col_title: 'Columna #PapoDeGrid',
-                col_sub: 'Artículos y análisis de pista',
-                contact_title: 'Contacto',
-                contact_sub: 'Prensa, pautas y alianzas',
-                modal_title: 'Contacto Comercial',
-                modal_desc: 'Para propuestas de patrocinio, pautas periodísticas, cobertura de eventos y prensa:',
-                mail_subject: 'Contacto Comercial / Prensa - Kiara Mila',
-                share_title: 'Kiara Mila | Periodista de Automovilismo',
-                share_text: 'Periodista de automovilismo, bastidores de la Fórmula 1, artículos y contacto comercial.',
-                copied: '¡Enlace copiado!'
-            }
-        };
-
-        let currentLang = localStorage.getItem('km_lang') || 'pt';
-        if (!translations[currentLang]) currentLang = 'pt';
-
-        function applyLanguage(lang) {
-            currentLang = lang;
-            const t = translations[lang];
-            document.documentElement.lang = t.htmlLang;
-            currentLangLabel.textContent = t.label;
-
-            document.querySelectorAll('[data-i18n]').forEach((el) => {
-                const key = el.getAttribute('data-i18n');
-                if (t[key]) el.textContent = t[key];
-            });
-
-            mailtoLink.href = `mailto:kiaramila@gmail.com?subject=${encodeURIComponent(t.mail_subject)}`;
-
-            document.querySelectorAll('.lang-option').forEach((btn) => {
-                const isSelected = btn.getAttribute('data-lang') === lang;
-                const check = btn.querySelector('.lang-check');
-                if (isSelected) {
-                    btn.classList.add('text-red-600', 'bg-red-50/70');
-                    check.classList.remove('hidden');
-                } else {
-                    btn.classList.remove('text-red-600', 'bg-red-50/70');
-                    check.classList.add('hidden');
-                }
-            });
-
-            localStorage.setItem('km_lang', lang);
-        }
-
-        function setLanguage(lang) {
-            applyLanguage(lang);
-            closeLangMenu();
-        }
-
-        function toggleLangMenu() {
-            const isHidden = langMenu.classList.contains('hidden');
-            langMenu.classList.toggle('hidden');
-            langBtn.setAttribute('aria-expanded', String(isHidden));
-        }
-
-        function closeLangMenu() {
-            langMenu.classList.add('hidden');
-            langBtn.setAttribute('aria-expanded', 'false');
-        }
-
-        function showToast(message) {
-            shareToast.textContent = message;
-            shareToast.classList.remove('opacity-0');
-            shareToast.classList.add('opacity-100');
-            setTimeout(() => {
-                shareToast.classList.remove('opacity-100');
-                shareToast.classList.add('opacity-0');
-            }, 2200);
-        }
-
-        async function sharePage() {
-            const t = translations[currentLang];
-            const shareUrl = document.querySelector('link[rel="canonical"]')?.href || window.location.href;
-            const shareData = {
-                title: t.share_title,
-                text: t.share_text,
-                url: shareUrl
-            };
-
-            if (navigator.share) {
-                try {
-                    await navigator.share(shareData);
-                    return;
-                } catch (err) {
-                    if (err.name === 'AbortError') return;
-                }
-            }
-
-            try {
-                await navigator.clipboard.writeText(shareUrl);
-                showToast(t.copied);
-            } catch {
-                const input = document.createElement('input');
-                input.value = shareUrl;
-                document.body.appendChild(input);
-                input.select();
-                document.execCommand('copy');
-                document.body.removeChild(input);
-                showToast(t.copied);
-            }
-        }
-
-        document.addEventListener('click', (e) => {
-            if (!langWrapper.contains(e.target)) closeLangMenu();
-        });
-
-        applyLanguage(currentLang);
-
-        if (bgVideo) {
-            bgVideo.muted = true;
-            bgVideo.play().catch(() => {});
-        }
-
-        function openModal() {
-            modal.classList.remove('opacity-0', 'pointer-events-none');
-            modalContent.classList.remove('scale-95');
-            modalContent.classList.add('scale-100');
-        }
-
-        function closeModal() {
-            modal.classList.add('opacity-0', 'pointer-events-none');
-            modalContent.classList.remove('scale-100');
-            modalContent.classList.add('scale-95');
-        }
-
-        modal.addEventListener('click', (e) => {
-            if (e.target === modal) closeModal();
-        });
-    </script>
-</body>
-</html>
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="ro
